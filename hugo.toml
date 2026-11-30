@@ -45,3 +45,8 @@ themesDir = "themes"
     name = "Photography"
     url = "/photography/"
     weight = 5
+
+  [[menu.main]]
+    name = "Brot"
+    url = "/brot/"
+    weight = 6
