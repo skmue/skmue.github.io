@@ -4,15 +4,15 @@ title: ""
 
 I develop weather forecasts for ski alpinism and freeride at www.map.powderguide.com,
 
-I offer weather forecasts for expeditions on high mountains,
+I offer weather forecasts for expeditions on high mountains like Denali,
 
-I lecture on meteorology and climate,
+I lecture on meteorology and climate at FH Joanneum in Austria,
 
 and I have been a researcher of the atmosphere and climate.
 
-You find information on all of that here.
+You find information on all of that here on my website.
 
-I am a child of the mountains and the woods,
+I am a boy of the mountains and the woods,
 
 I enjoy baking bread and having soups.
 
