@@ -8,11 +8,17 @@ title = 'Curriculum Vitae'
 
 ## Work Experience
 
-### [03/2023–Present]: Expedition Meteorology — PowderGuide.com
+### [10/2026-02/2027] Lecturer at FH Joanneum in Kapfenberg, Austria
 
-Providing personalized weather forecasts for high-altitude mountaineering expeditions in the Americas.
+The Basics of Meteorology and Climate Physics
 
-Mountains:
+### [2021-]: Chief Meteorologist — PowderGuide.com
+
+Bi-monthly preparation of the WeatherBlog
+
+Presentation on "Weather forecasting for skitouring and freeride"
+
+Personalized weather forecasts for high-altitude mountaineering expeditions in the Americas:
 
 * Ancohuma, Bolivia (6427 m) — April 2026
 * Parinacota, Bolivia (6380 m) — May 2026

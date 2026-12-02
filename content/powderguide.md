@@ -69,19 +69,11 @@ Further my interpretation of meteograms, referred to as PowderGrams, were operat
 - implementation of the global ICON und WRF-HRRR-AK forecasts in PowderGrams
 
 
-# Projects: 
-### avalanche risk maps
-
-- Michael Neuhauser and Chris d’Amboise
-- co-development of a novel dataset of avalanche release and runout zones
-    -using FlowPy
-    -specialised for the demands of freeriders und ski alpinists
-- slope steepness and exposition
-
+# Projects:
 ### Implementation of an operational snow pack modelling
 
 - forecast of the snow pack for selected mountains and different expositions and altitudes
-    - using SNOWPACK and AWSOME
+    - using SNOWPACK
     - focussing on snow grain types and snow quality
     - with potential for avalanche risk assessment
 <!-- Anselm Köhler
